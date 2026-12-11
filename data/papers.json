@@ -143,7 +143,74 @@
     "pdf": "papers/leading/Iatropoulos_2026_SpMed_Open.pdf",
     "code": "https://github.com/spyrosiatr op/I-ReductAI_results",
     "bibtex": "@article{Iatropoulos_2026_IREDUCTAI_results, title={Effect of an Unsupervised Multidomain Intervention Integrating Education, Neuromuscular Exercises, Psychological Techniques, and Injury Prognostic Feedback Through Machine Learning, on Injury Risk Reduction in Athletics (Track-and-Field): Results of a Nation-Wide Randomised Controlled Trial (I-ReductAI)}, volume={12}, ISSN={2198-9761}, DOI={10.1186/s40798-026-01146-2}, number={1}, pages={199}, journal={Sports Medicine - Open}, publisher={Springer Science and Business Media LLC}, author={Iatropoulos, Spyridon and Dandrieux, Pierre-Eddy and Blanco, David and Ruffault, Alexis and Gignoux, Estelle and Mosser, Constance and Hollander, Karsten and Navarro, Laurent and Edouard, Pascal}, year={2026}, month=dec, date={2026-12-05} }"
-    }
+    }, 
+    {
+    "title": "Effectiveness of a structured template to improve completeness of reporting randomised trial protocols: randomised controlled trial",
+    "authors": [
+      "David Blanco",
+      "David Chen",
+      "Aída Cadellans-Arróniz",
+      "Márcio Vinícius Fagundes Donadio",
+      "Pascal Edouard",
+      "Spyridon Iatropoulos",
+      "Pierre-Eddy Dandrieux",
+      "Martí Casals",
+      "Jordi Cortés",
+      "Caroline Struthers",
+      "James Harwood",
+      "Gary S Collins",
+      "Jamie J Kirkham",
+      "Srinivas Raman",
+      "Melissa L Rethlefsen",
+      "Adrian Aldcroft",
+      "Sara Schroter"
+    ],
+    "year": 2026,
+    "published": "2026",
+    "journal": "BMJ",
+    "link": "https://doi.org/10.1136/bmj-2026-100917",
+    "pdf": "https://www.bmj.com/content/395/bmj-2026-100917.full.pdf",
+    "code": null,
+    "bibtex": "@article{Blancoe100917, author={Blanco, David and Chen, David and Cadellans-Arróniz, Aída and Donadio, Márcio Vinícius Fagundes and Edouard, Pascal and Iatropoulos, Spyridon and Dandrieux, Pierre-Eddy and Casals, Martí and Cortés, Jordi and Struthers, Caroline and Harwood, James and Collins, Gary S and Kirkham, Jamie J and Raman, Srinivas and Rethlefsen, Melissa L and Aldcroft, Adrian and Schroter, Sara}, title={Effectiveness of a structured template to improve completeness of reporting randomised trial protocols: randomised controlled trial}, volume={395}, elocation-id={e100917}, year={2026}, doi={10.1136/bmj-2026-100917}, publisher={BMJ Publishing Group Ltd}, journal={BMJ}, URL={https://www.bmj.com/content/395/bmj-2026-100917} }"
+    },
+    {
+    "title": "Hamstring muscle injury rehabilitation in sports: a scoping review",
+    "authors": [
+      "Aïda Cadellans-Arróniz",
+      "Caroline Prince",
+      "Spyridon Iatropoulos",
+      "Jurdan Mendiguchia",
+      "Kenny Guex",
+      "Jean-Benoît Morin",
+      "Alexandre Rambaud",
+      "Pascal Edouard"
+    ],
+    "year": 2026,
+    "published": "2026-09",
+    "journal": "BMJ Open Sport & Exercise Medicine",
+    "link": "https://doi.org/10.1136/bmjsem-2025-003110",
+    "pdf": "https://bmjopensem.bmj.com/content/12/3/e003110.full.pdf",
+    "code": null,
+    "bibtex": "@article{CadellansArroniz_2026, author={Cadellans-Arróniz, Aïda and Prince, Caroline and Iatropoulos, Spyridon and Mendiguchia, Jurdan and Guex, Kenny and Morin, Jean-Benoît and Rambaud, Alexandre and Edouard, Pascal}, title={Hamstring muscle injury rehabilitation in sports: a scoping review}, volume={12}, number={3}, pages={e003110}, year={2026}, month=sep, doi={10.1136/bmjsem-2025-003110}, journal={BMJ Open Sport and Exercise Medicine}, publisher={BMJ Group} }"
+  },
+  {
+  "title": "Data visualisation for reporting epidemiological data on injury and other health conditions in sport",
+  "authors": [
+    "Pascal Edouard",
+    "Spyridon Iatropoulos",
+    "Pierre-Eddy Dandrieux",
+    "Karsten Hollander",
+    "Astrid Junge",
+    "Laurent Navarro"
+  ],
+  "year": 2026,
+  "published": "2026-08",
+  "journal": "Journal of Science and Medicine in Sport",
+  "link": "https://doi.org/10.1016/j.jsams.2026.08.001",
+  "pdf": null,
+  "code": "https://iprevapp.emse.fr/igraphs",
+  "bibtex": "@article{Edouard_2026_Data_visualisation, title={Data visualisation for reporting epidemiological data on injury and other health conditions in sport}, author={Edouard, Pascal and Iatropoulos, Spyridon and Dandrieux, Pierre-Eddy and Hollander, Karsten and Junge, Astrid and Navarro, Laurent}, journal={Journal of Science and Medicine in Sport}, year={2026}, month=aug, doi={10.1016/j.jsams.2026.08.001}, ISSN={1878-1861} }"
+  }
 
   ]
 }
