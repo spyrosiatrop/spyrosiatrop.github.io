@@ -129,6 +129,20 @@
     "pdf": null, 
     "code": null,
     "bibtex": "@article{Edouard_2026, title={Prevalence, incidence and characteristics of musculoskeletal injuries in Athletics (track and field): a systematic review and meta-analysis}, ISSN={1473-0480}, url={http://dx.doi.org/10.1136/bjsports-2025-110541}, DOI={10.1136/bjsports-2025-110541}, journal={British Journal of Sports Medicine}, publisher={BMJ}, author={Edouard, Pascal and Tsukahara, Yuka and Mann, Robert H and de Neve, Nicolas and Timpka, Toomas and Iatropoulos, Spyridon and Blanco, David and Dandrieux, Pierre-Eddy and Jacobsson, Jenny and Mosser, Constance and Thornton, Jane S and Branco, Pedro and Hoenig, Tim and Hollander, Karsten}, year={2026}, month=feb, pages={bjsports-2025-110541} }"
+    }, 
+    {
+    "title": "Effect of an Unsupervised Multidomain Intervention Integrating Education, Neuromuscular Exercises, Psychological Techniques, and Injury Prognostic Feedback Through Machine Learning, on Injury Risk Reduction in Athletics (Track-and-Field): Results of a Nation-Wide Randomised Controlled Trial (I-ReductAI)",
+    "authors": ["Spyridon Iatropoulos", "Pierre-Eddy Dandrieux",
+      "David Blanco", "Alexis Ruffault", "Estelle Gignoux",
+      "Constance Mosser", "Karsten Hollander", "Laurent Navarro", "Pascal Edouard"
+    ],
+    "year": 2026,
+    "published": "2026-12",
+    "journal": "Sports Medicine - Open",
+    "link": "https://doi.org/10.1186/s40798-026-01146-2",
+    "pdf": "papers/leading/Iatropoulos_2026_SpMed_Open.pdf",
+    "code": "https://github.com/spyrosiatr op/I-ReductAI_results",
+    "bibtex": "@article{Iatropoulos_2026_IREDUCTAI_results, title={Effect of an Unsupervised Multidomain Intervention Integrating Education, Neuromuscular Exercises, Psychological Techniques, and Injury Prognostic Feedback Through Machine Learning, on Injury Risk Reduction in Athletics (Track-and-Field): Results of a Nation-Wide Randomised Controlled Trial (I-ReductAI)}, volume={12}, ISSN={2198-9761}, DOI={10.1186/s40798-026-01146-2}, number={1}, pages={199}, journal={Sports Medicine - Open}, publisher={Springer Science and Business Media LLC}, author={Iatropoulos, Spyridon and Dandrieux, Pierre-Eddy and Blanco, David and Ruffault, Alexis and Gignoux, Estelle and Mosser, Constance and Hollander, Karsten and Navarro, Laurent and Edouard, Pascal}, year={2026}, month=dec, date={2026-12-05} }"
     }
 
   ]
